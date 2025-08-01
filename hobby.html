@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Be My Girlfriend 💖</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #ffb6c1, #ff69b4);
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      color: white;
+      text-align: center;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+    .btn-container {
+      display: flex;
+      gap: 20px;
+    }
+    button {
+      padding: 15px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    #yesBtn {
+      background-color: #ff4081;
+      color: white;
+    }
+    #yesBtn:hover {
+      background-color: #e91e63;
+      transform: scale(1.1);
+    }
+    #noBtn {
+      background-color: #f8bbd0;
+      color: #333;
+      position: relative;
+    }
+  </style>
+</head>
+<body>
+  <h1>Will you be my girlfriend? 💌</h1>
+  <div class="btn-container">
+    <button id="yesBtn" onclick="alert('Yay! You made me the happiest person 💕')">Yes</button>
+    <button id="noBtn" onmouseover="moveNo()">No</button>
+  </div>
+
+  <script>
+    function moveNo() {
+      const noBtn = document.getElementById('noBtn');
+      const x = Math.floor(Math.random() * 200) - 100;
+      const y = Math.floor(Math.random() * 200) - 100;
+      noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    }
+  </script>
+</body>
+</html
